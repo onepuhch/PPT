@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+output/*.pptx
+input/*
+!input/.gitkeep
+assets/*.png
+assets/*.jpg
+assets/*.svg
+*.egg-info/
+.venv/
+venv/
